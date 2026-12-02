@@ -1,0 +1,6 @@
+{
+	"name": "vlua",
+	"tree": {
+		"$path": "src"
+	}
+}
